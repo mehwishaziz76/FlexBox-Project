@@ -1,0 +1,89 @@
+*{
+    margin:0px;
+    border:0px;
+    box-sizing: border-box;
+}
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    margin: 10px 50px;
+    align-items: center;
+   
+   
+}
+.first-child img{
+    width:70px;
+    height:70px;
+    border-radius: 50%;
+    
+}
+.list-items{
+ display:flex;
+
+}
+ .list-items a{
+    padding:20px;
+    text-decoration: none;
+   
+ }
+ .list-items li{
+    list-style: none;
+     letter-spacing: 2px;
+    word-spacing: 1px;
+ }
+ .third-child button{
+    width:80px;
+    border: none;
+    background-color:rgb(201, 140, 28);
+    color: blue;
+    font-weight: 700;
+    padding:5px;
+    border-radius: 20px;
+    
+    cursor:pointer;
+ }
+ .third-child button:hover{
+         background-color: blueviolet;
+         width:90px;
+         height:40px;
+ }
+ .banner img{
+    width:100vw;
+    height:70vh;
+
+ }
+ .jewellary{
+    width:22vw;
+    margin:20px 0px;
+    cursor: pointer;
+ 
+ }
+ .jewellaries{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin:10px 35px;
+ }
+.jewellary img{
+    width:200px;
+    height:200px;
+       border-radius: 22px;
+}
+.jewellary h2{
+    font-size: 25px;
+    color: gray;
+    font-weight: 300;
+    margin:12px 0px;
+}
+.jewellary p{
+    font-size: 13px;
+    color: gray;
+      margin:12px 0px;
+}
+.jewellary-heading{
+     text-align: center;
+     margin: 20px 0px;
+     font-weight: 300;
+     font-size: 60px;
+     color: blue;
+}
